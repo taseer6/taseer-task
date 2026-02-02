@@ -1,0 +1,49 @@
+{
+    "compilerOptions": {
+        /* --- Base Strictness --- */
+        "strict": true,
+        "noUncheckedIndexedAccess": true,
+        // Crucial: Checks array/object index access
+        "exactOptionalPropertyTypes": false,
+        // Disallows assigning 'undefined' to optional properties
+        "noImplicitOverride": true,
+        // Forces `override` keyword in child classes
+        "noImplicitReturns": true,
+        // Ensures all code paths return a value
+        "noFallthroughCasesInSwitch": true,
+        // Prevents switch case fallthroughs
+        "allowUnreachableCode": false,
+        // Errors if code is unreachable
+        "allowUnusedLabels": false,
+        // Errors on unused labels
+
+        "module": "ESNext",
+        // Or "NodeNext" depending on environment
+        "moduleResolution": "Bundler",
+        // Or "NodeNext"
+        "resolveJsonModule": true,
+        "isolatedModules": true,
+        // Essential for Vite/esbuild environments
+        "verbatimModuleSyntax": true,
+        // Enforces modern import/export syntax (replaces importsNotUsedAsValues)
+        "forceConsistentCasingInFileNames": true,
+        "skipLibCheck": true,
+        // Saves time by ignoring checks in node_modules
+
+        "target": "ES2022",
+        // Modern JS output
+        "declaration": true,
+        // Emit .d.ts files
+        "sourceMap": true,
+        // Useful for debugging
+
+        "baseUrl": "."
+        //    "paths": {
+        //      "@types": [
+        //        ".app/src/types/*"
+        //      ]
+        //    }
+    },
+    "include": ["src/**/*", "playwright.config.ts"],
+    "exclude": ["node_modules"]
+}

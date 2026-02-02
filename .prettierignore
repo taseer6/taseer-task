@@ -1,0 +1,6 @@
+node_modules/
+src/test-results/
+src/reports/
+playwright-report/
+blob-report/
+pnpm-lock.yaml
